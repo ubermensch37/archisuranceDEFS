@@ -577,4 +577,28 @@
         xsi:type="archimate:BusinessInterface"
         href="BusinessInterface_1536.xml#1536"/>
   </children>
+  <children
+      xsi:type="archimate:DiagramModelArchimateObject"
+      id="id-d31bfd203de24d51bfca46d64e7664bd">
+    <bounds
+        x="81"
+        y="513"
+        width="120"
+        height="55"/>
+    <archimateElement
+        xsi:type="archimate:Capability"
+        href="Capability_id-4ee74391086c41d0b6e87089b65f02c4.xml#id-4ee74391086c41d0b6e87089b65f02c4"/>
+  </children>
+  <children
+      xsi:type="archimate:DiagramModelArchimateObject"
+      id="id-bf5660f87a5e48be84af4ea0f668bb30">
+    <bounds
+        x="264"
+        y="540"
+        width="120"
+        height="55"/>
+    <archimateElement
+        xsi:type="archimate:Capability"
+        href="Capability_id-5408ddca66d448289c2e5751eaa0c5ec.xml#id-5408ddca66d448289c2e5751eaa0c5ec"/>
+  </children>
 </archimate:ArchimateDiagramModel>

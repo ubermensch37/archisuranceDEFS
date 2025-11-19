@@ -28,7 +28,8 @@
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
       id="4008"
-      targetConnections="4024">
+      targetConnections="4024"
+      type="1">
     <sourceConnections
         xsi:type="archimate:DiagramModelArchimateConnection"
         id="4023"
@@ -50,7 +51,8 @@
   <children
       xsi:type="archimate:DiagramModelGroup"
       id="4010"
-      name="Travel Insurance">
+      name="Travel Insurance"
+      textAlignment="1">
     <bounds
         x="40"
         y="200"
@@ -72,7 +74,8 @@
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="4016"
-        fillColor="#0080c0">
+        fillColor="#0080c0"
+        type="1">
       <bounds
           x="480"
           y="83"

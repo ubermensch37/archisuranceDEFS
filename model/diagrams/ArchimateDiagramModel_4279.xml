@@ -7,7 +7,8 @@
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
       id="4288"
-      fillColor="#ff8080">
+      fillColor="#ff8080"
+      type="1">
     <sourceConnections
         xsi:type="archimate:DiagramModelArchimateConnection"
         id="c5b68bd5"
@@ -28,7 +29,8 @@
   </children>
   <children
       xsi:type="archimate:DiagramModelGroup"
-      id="4299">
+      id="4299"
+      textAlignment="1">
     <bounds
         x="80"
         y="300"
@@ -37,7 +39,8 @@
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="4308"
-        targetConnections="4312">
+        targetConnections="4312"
+        type="1">
       <sourceConnections
           xsi:type="archimate:DiagramModelArchimateConnection"
           id="4313"
@@ -68,7 +71,8 @@
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="4305"
-        targetConnections="4314">
+        targetConnections="4314"
+        type="1">
       <bounds
           x="380"
           y="133"
@@ -81,7 +85,8 @@
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="4307"
-        targetConnections="c5b68bd5">
+        targetConnections="c5b68bd5"
+        type="1">
       <sourceConnections
           xsi:type="archimate:DiagramModelArchimateConnection"
           id="4312"
@@ -103,7 +108,8 @@
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="4306"
-        targetConnections="4313">
+        targetConnections="4313"
+        type="1">
       <sourceConnections
           xsi:type="archimate:DiagramModelArchimateConnection"
           id="4315"
@@ -135,7 +141,8 @@
   <children
       xsi:type="archimate:DiagramModelGroup"
       id="4289"
-      name="Front office Applications">
+      name="Front office Applications"
+      textAlignment="1">
     <bounds
         x="80"
         y="40"
@@ -144,7 +151,8 @@
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="4298"
-        targetConnections="4315">
+        targetConnections="4315"
+        type="1">
       <sourceConnections
           xsi:type="archimate:DiagramModelArchimateConnection"
           id="4311"
@@ -166,7 +174,8 @@
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="4297"
-        targetConnections="4310 4309 4311">
+        targetConnections="4310 4309 4311"
+        type="1">
       <bounds
           x="30"
           y="33"
@@ -178,7 +187,8 @@
     </children>
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
-        id="4296">
+        id="4296"
+        type="1">
       <sourceConnections
           xsi:type="archimate:DiagramModelArchimateConnection"
           id="4309"
@@ -200,7 +210,8 @@
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="4295"
-        targetConnections="4317">
+        targetConnections="4317"
+        type="1">
       <sourceConnections
           xsi:type="archimate:DiagramModelArchimateConnection"
           id="4310"
